@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MRZ web oficial</title>
+<meta name="claude:search" content="Web de artista del rapero MRZ, de Nigrán. Una foto en blanco y negro de un muro con grafitis a toda pantalla, su throw-up MRZ en azul dibujado a mano y un letrero rojo vertical con 台北 que hace de menú. Sus portadas pegadas una junto a otra como carteles, sus videoclips, enlaces a sus batallas de freestyle, bio en primera persona y contacto. Es un portafolio musical o kit de prensa de rap de calle.">
+<meta name="description" content="MRZ, rapero de Nigrán: sus temas, videoclips, batallas de freestyle y contacto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;800&family=Sedgwick+Ave+Display&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@900&text=台北&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="sign" aria-label="Secciones">
+  <a class="mark" href="#inicio">MRZ</a>
+  <span class="han" aria-hidden="true">台北</span>
+  <ul>
+    <li><a class="link" href="#musica">Música</a></li>
+    <li><a class="link" href="#videos">Vídeos</a></li>
+    <li><a class="link" href="#freestyle">Freestyle</a></li>
+    <li><a class="link" href="#bio">Bio</a></li>
+    <li><a class="link" href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="inicio">
+  <img class="shot" src="covers/tiempos-de-rezo.jpg" alt="">
+  <div class="container">
+    <div class="piece">
+      <h1><img class="throw" src="img/mrz-throwup.png" alt="MRZ" width="676" height="412"></h1>
+      <span class="tag" aria-hidden="true">Nigrán</span>
+    </div>
+    <p class="lead">Rap de calle desde Nigrán, en las Rías Baixas.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://open.spotify.com/artist/52Fogi1SjaA5SoRUTrJibH" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.6 14.4a.6.6 0 0 1-.9.2c-2.4-1.5-5.4-1.8-9-1a.6.6 0 1 1-.3-1.2c3.9-.9 7.2-.5 9.9 1.1.3.2.4.6.3.9zm1.2-2.7a.8.8 0 0 1-1 .3c-2.7-1.7-6.9-2.2-10.2-1.2a.8.8 0 1 1-.4-1.5c3.7-1.1 8.3-.6 11.4 1.4.3.2.4.7.2 1zm.1-2.8C14.7 9 9.4 8.8 6.3 9.7a.9.9 0 1 1-.5-1.8c3.5-1.1 9.4-.9 13.1 1.3a.9.9 0 1 1-1 1.7z"/></svg>
+        Escuchar en Spotify</a>
+      <a class="btn" href="https://www.youtube.com/@Mrzzz7z" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.5v-7l6 3.5z"/></svg>
+        YouTube</a>
+      <a class="latest" href="https://www.youtube.com/watch?v=AuDKSstzqUc" target="_blank" rel="noopener">
+        <img src="covers/w-sol-y-luna.jpg" alt="">
+        <span><b>SOL ¥ LUNA</b><span>Nuevo, 21 dic 2026</span></span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="strip" aria-hidden="true"><p id="tapeText"></p></div>
+
+<section class="band music" id="musica"><div class="container">
+  <h2>Música</h2>
+  <p class="lead">Siete temas desde octubre de 2025. El último, SOL ¥ LUNA, salió el 21 de diciembre de 2026.</p>
+  <div class="wall" id="rels" style="margin-block-start: var(--space-xl)"></div>
+</div></section>
+
+<section class="band videos" id="videos"><div class="container">
+  <h2>Vídeos</h2>
+  <div class="screens" id="vids"></div>
+  <a class="btn" href="https://www.youtube.com/@Mrzzz7z" target="_blank" rel="noopener">Ir al canal @Mrzzz7z</a>
+</div></section>
+
+<section class="band free" id="freestyle"><div class="container">
+  <h2>Freestyle</h2>
+  <p class="lead">Antes de los temas, las batallas. Sus rondas de improvisación están en estos dos canales.</p>
+  <div class="leagues">
+    <a class="league" href="https://www.youtube.com/@CanteraEubattles" target="_blank" rel="noopener">
+      <b>Cantera EU Battles</b>
+      <span>Ver batallas en YouTube</span>
+    </a>
+    <a class="league" href="https://www.youtube.com/@Terranova_ntlk/search?query=mrz" target="_blank" rel="noopener">
+      <b>Terranova</b>
+      <span>Ver batallas de MRZ en YouTube</span>
+    </a>
+  </div>
+</div></section>
+
+<section class="band bio" id="bio"><div class="container">
+  <figure><img src="img/mrz.webp" alt="MRZ con sudadera blanca, foto en el espejo"></figure>
+  <div>
+    <h2>Bio</h2>
+    <p class="draft">Borrador en su voz: que MRZ lo retoque a su manera.</p>
+    <p>Soy MRZ y rapeo desde Nigrán, en las Rías Baixas. Escribo lo que vivo y lo que veo al salir de casa: la calle, la noche y la gente con la que me muevo. Grabo mis temas por mi cuenta.</p>
+    <p>Antes de grabar me curtí en las batallas de freestyle, improvisando en Cantera EU Battles y en Terranova. De ahí viene mi forma de escribir: directa y sin rodeos.</p>
+    <dl class="facts">
+      <div><dt>De</dt><dd>Nigrán, Pontevedra</dd></div>
+      <div><dt>Empecé en</dt><dd>Batallas de freestyle</dd></div>
+      <div><dt>Con</dt><dd>Prez209, ZIBACK</dd></div>
+      <div><dt>Productores</dt><dd>jamusinosmusic, O Pirata, Zak</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="band contact" id="contacto"><div class="container">
+  <div>
+    <h2>Contacto</h2>
+    <p class="lead">Para conciertos, colaboraciones y prensa.</p>
+  </div>
+  <dl>
+    <dt>Instagram</dt>
+    <dd><a class="ig" href="https://www.instagram.com/oliver.mariuzza_/" target="_blank" rel="noopener">@oliver.mariuzza_</a></dd>
+    <dt>Correo de contrataciones</dt>
+    <dd><a class="mail" href="mailto:ghostoliverch@gmail.com">ghostoliverch@gmail.com</a></dd>
+  </dl>
+</div></section>
+
+<footer><div class="container">
+  <span class="tag">mrz</span>
+  <ul>
+    <li><a href="https://open.spotify.com/artist/52Fogi1SjaA5SoRUTrJibH" target="_blank" rel="noopener">Spotify</a></li>
+    <li><a href="https://www.youtube.com/@Mrzzz7z" target="_blank" rel="noopener">YouTube</a></li>
+    <li><a href="https://www.instagram.com/oliver.mariuzza_/" target="_blank" rel="noopener">Instagram</a></li>
+  </ul>
+  <small>Nigrán, <span id="yr">2026</span></small>
+</div></footer>
+
+<script>
+{
+  const v = id => 'https://www.youtube.com/watch?v=' + id;
+  // [título, fecha, créditos, imagen, enlace, apaisada]
+  const rels = [
+    ['SOL ¥ LUNA', '21 dic 2026', '', 'covers/w-sol-y-luna.jpg', v('AuDKSstzqUc'), 1],
+    ['Sombras Rojas', '10 dic 2026', 'prod. jamusinosmusic', 'covers/w-sombras-rojas.jpg', v('lbK9oxwdBIM'), 1],
+    ['ESKEMAS', '29 nov 2026', 'prod. jamusinosmusic', 'covers/w-eskemas.jpg', v('eubWW4ZGNvg'), 1],
+    ['Kotoamatsukami', '12 nov 2026', 'prod. jamusinosmusic', 'covers/sq-kotoamatsukami.jpg', v('HDrcdvGMfRs')],
+    ['TAI PEI', '6 jun 2026', 'con Prez209, prod. O Pirata', 'covers/taipei.jpg', 'https://open.spotify.com/track/5SK2o3wNRxsADmxi3ryiPH'],
+    ['GRAFITO', '5 dic 2025', 'prod. Zak', 'covers/sq-grafito.jpg', v('OrNHsGCsXJY')],
+    ['TIEMPOS DE REZO', '20 oct 2025', 'con ZIBACK', 'covers/tiempos-de-rezo.jpg', 'https://open.spotify.com/track/3DuqRf3YBA8iwd9PVbCQeN']
+  ];
+  document.getElementById('rels').innerHTML = rels.map(([t, d, c, img, url, wide], i) =>
+    `<a class="poster${wide ? ' wide' : ''}" href="${url}" target="_blank" rel="noopener"><div class="art"><img src="${img}" alt="Portada de ${t}" loading="lazy"></div><div class="cap">${i === 0 ? '<span class="tag">nuevo</span>' : ''}<h3>${t}</h3><small>${d}</small>${c ? `<small>${c}</small>` : ''}</div></a>`).join('');
+
+  document.getElementById('tapeText').textContent = rels.map(r => r[0]).concat(['Nigrán', 'Freestyle']).join('   ✕   ');
+
+  const play = '<svg class="play" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="currentColor"/><path d="M26 20l18 12-18 12z" fill="var(--color-accent-ink)"/></svg>';
+  const vids = [
+    ['SOL ¥ LUNA', 'AuDKSstzqUc', 'sol-y-luna'],
+    ['Sombras Rojas', 'lbK9oxwdBIM', 'sombras-rojas'],
+    ['ESKEMAS', 'eubWW4ZGNvg', 'eskemas'],
+    ['Kotoamatsukami', 'HDrcdvGMfRs', 'kotoamatsukami'],
+    ['TAI PEI, con Prez209', 'U2zHr4uLR9w', 'yt-U2zHr4uLR9w'],
+    ['GRAFITO', 'OrNHsGCsXJY', 'grafito'],
+    ['TIEMPOS DE REZO, con ZIBACK', '07I1EfK2lW4', 'yt-07I1EfK2lW4']
+  ];
+  document.getElementById('vids').innerHTML = vids.map(([t, id, f], i) =>
+    `<a class="screen${i === 0 ? ' big' : ''}" href="${v(id)}" target="_blank" rel="noopener"><div class="tv"><img src="covers/${f}.jpg" alt="" loading="lazy">${play}</div><h3>${t}</h3></a>`).join('');
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
