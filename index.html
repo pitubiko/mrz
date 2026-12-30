@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MRZ web oficial</title>
-<meta name="claude:search" content="Web de artista del rapero MRZ, de Nigrán. Una foto en blanco y negro de un muro con grafitis a toda pantalla, su throw-up MRZ en azul dibujado a mano y un letrero rojo vertical con 台北 que hace de menú. Sus portadas pegadas una junto a otra como carteles, sus videoclips, enlaces a sus batallas de freestyle, bio en primera persona y contacto. Es un portafolio musical o kit de prensa de rap de calle.">
-<meta name="description" content="MRZ, rapero de Nigrán: sus temas, videoclips, batallas de freestyle y contacto.">
+<meta name="claude:search" content="Web de artista del rapero MRZ, de Nigrán. Una foto en blanco y negro de un muro con grafitis a toda pantalla, su throw-up MRZ en azul dibujado a mano y un letrero rojo vertical con 台北 que hace de menú. Sus portadas pegadas una junto a otra como carteles, sus videoclips, su bio en primera persona y contacto. Es un portafolio musical o kit de prensa de rap de calle.">
+<meta name="description" content="MRZ, rapero de Nigrán: sus temas, videoclips, bio y contacto.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;800&family=Sedgwick+Ave+Display&display=swap" rel="stylesheet">
@@ -21,7 +21,6 @@
   <ul>
     <li><a class="link" href="#musica">Música</a></li>
     <li><a class="link" href="#videos">Vídeos</a></li>
-    <li><a class="link" href="#freestyle">Freestyle</a></li>
     <li><a class="link" href="#bio">Bio</a></li>
     <li><a class="link" href="#contacto">Contacto</a></li>
   </ul>
@@ -64,31 +63,16 @@
   <a class="btn" href="https://www.youtube.com/@Mrzzz7z" target="_blank" rel="noopener">Ir al canal @Mrzzz7z</a>
 </div></section>
 
-<section class="band free" id="freestyle"><div class="container">
-  <h2>Freestyle</h2>
-  <p class="lead">Antes de los temas, las batallas. Sus rondas de improvisación están en estos dos canales.</p>
-  <div class="leagues">
-    <a class="league" href="https://www.youtube.com/@CanteraEubattles" target="_blank" rel="noopener">
-      <b>Cantera EU Battles</b>
-      <span>Ver batallas en YouTube</span>
-    </a>
-    <a class="league" href="https://www.youtube.com/@Terranova_ntlk/search?query=mrz" target="_blank" rel="noopener">
-      <b>Terranova</b>
-      <span>Ver batallas de MRZ en YouTube</span>
-    </a>
-  </div>
-</div></section>
 
 <section class="band bio" id="bio"><div class="container">
   <figure><img src="img/mrz.webp" alt="MRZ con sudadera blanca, foto en el espejo"></figure>
   <div>
     <h2>Bio</h2>
-    <p class="draft">Borrador en su voz: que MRZ lo retoque a su manera.</p>
-    <p>Soy MRZ y rapeo desde Nigrán, en las Rías Baixas. Escribo lo que vivo y lo que veo al salir de casa: la calle, la noche y la gente con la que me muevo. Grabo mis temas por mi cuenta.</p>
-    <p>Antes de grabar me curtí en las batallas de freestyle, improvisando en Cantera EU Battles y en Terranova. De ahí viene mi forma de escribir: directa y sin rodeos.</p>
+    <p>Klk soy MRZ (Oliver). Soy un chaval de 17 años de Galicia que le mola pensar en frases, pintar y esas vainas You know.</p>
+    <p>Hasta la polla del rap comercial, borro más frases de las que escribo. <a href="#musica">Escúchate un tema</a> sikieres.</p>
+    <p>Porsiakaso: si eres facha mejor ni escuches mis temas, cierra la página y léete un libro de historia.</p>
     <dl class="facts">
       <div><dt>De</dt><dd>Nigrán, Pontevedra</dd></div>
-      <div><dt>Empecé en</dt><dd>Batallas de freestyle</dd></div>
       <div><dt>Con</dt><dd>Prez209, ZIBACK</dd></div>
       <div><dt>Productores</dt><dd>jamusinosmusic, O Pirata, Zak</dd></div>
     </dl>
@@ -134,7 +118,7 @@
   document.getElementById('rels').innerHTML = rels.map(([t, d, c, img, url, wide], i) =>
     `<a class="poster${wide ? ' wide' : ''}" href="${url}" target="_blank" rel="noopener"><div class="art"><img src="${img}" alt="Portada de ${t}" loading="lazy"></div><div class="cap">${i === 0 ? '<span class="tag">nuevo</span>' : ''}<h3>${t}</h3><small>${d}</small>${c ? `<small>${c}</small>` : ''}</div></a>`).join('');
 
-  document.getElementById('tapeText').textContent = rels.map(r => r[0]).concat(['Nigrán', 'Freestyle']).join('   ✕   ');
+  document.getElementById('tapeText').textContent = rels.map(r => r[0]).concat(['Nigrán', 'Galicia']).join('   ✕   ');
 
   const play = '<svg class="play" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="currentColor"/><path d="M26 20l18 12-18 12z" fill="var(--color-accent-ink)"/></svg>';
   const vids = [

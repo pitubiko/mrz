@@ -4,6 +4,7 @@
 /* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V5 · weakest: E, sin el render tier no puedo medir el pliegue a 1280x800; lo compruebo a mano en el navegador */
 /* Hallmark · waive 37 · Noto Sans TC se carga solo con los glifos 台北 · el letrero de Taipéi es la idea de la página y ninguna de las otras tres letras tiene esos caracteres */
 /* Hallmark · dismissed 23 · la cinta y la banda de vídeos son el rojo del letrero, la idea de la página; el resto es asfalto y hormigón */
+/* Hallmark · dropped freestyle, https://www.youtube.com/@CanteraEubattles, https://www.youtube.com/@Terranova_ntlk/search?query=mrz · MRZ pidió quitar la sección de freestyle */
 /* Hallmark · dropped n · era el filtro SVG del grano de la versión anterior, quitado por pintado */
 @import url("./tokens.css");
 @import url("./base.css");
@@ -97,14 +98,6 @@ h3 { font-family: var(--font-body); font-size: var(--text-lg); font-weight: 800;
 .videos .btn { border-color: var(--color-accent-ink); color: var(--color-accent-ink); margin-block-start: var(--space-xl); }
 .videos .btn:hover { background: var(--color-accent-ink); color: var(--color-accent); }
 
-/* freestyle */
-.free { background: var(--color-paper-3); }
-.leagues { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); margin-block-start: var(--space-xl); }
-.league { display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-2xl); min-height: 260px; padding: var(--space-xl); border: 3px solid var(--color-ink); text-decoration: none; transition: border-color var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out); }
-.league b { font: 900 clamp(2.5rem, 5vw, 4.25rem) / 1 var(--font-display); text-transform: uppercase; }
-.league span { font-weight: 800; }
-.league:hover { border-color: var(--color-accent); background: var(--color-paper); }
-.league:active { background: var(--color-paper-2); }
 
 /* bio */
 .bio { background: var(--color-paper-2); }
@@ -112,8 +105,10 @@ h3 { font-family: var(--font-body); font-size: var(--text-lg); font-weight: 800;
 .bio figure { margin: 0; }
 .bio figure img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 35% 30%; filter: grayscale(1) contrast(1.15); }
 .bio p + p { margin-block-start: var(--space-md); }
-.bio .draft { font-size: var(--text-sm); color: var(--color-muted); margin-block-end: var(--space-lg); }
-.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--space-xl); margin: var(--space-xl) 0 0; }
+.bio p a { font-weight: 800; text-decoration-color: var(--color-accent); text-decoration-thickness: 3px; text-underline-offset: 0.2em; }
+.bio p a:hover { color: var(--color-accent); }
+.bio p a:active { opacity: 0.8; }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg) var(--space-xl); margin: var(--space-xl) 0 0; }
 .facts dt { color: var(--color-muted); font-size: var(--text-sm); }
 .facts dd { margin: 0; font: 900 var(--text-xl) / 1.1 var(--font-display); text-transform: uppercase; }
 
@@ -154,10 +149,9 @@ a:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; tr
 }
 @media (max-width: 40rem) {
   .sign .han { display: none; }
-  .leagues { grid-template-columns: minmax(0, 1fr); }
   .facts { grid-template-columns: minmax(0, 1fr); }
   .latest { margin-inline-start: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .btn, .poster, .screen img, .league, .sign a { transition: none; }
+  .btn, .poster, .screen img, .sign a { transition: none; }
 }
